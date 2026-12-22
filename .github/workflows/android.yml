@@ -1,5 +1,3 @@
- .github/workflows/android.yml.
- 
 name: Build AI Council APK
 
 on:
